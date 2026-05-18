@@ -130,7 +130,7 @@ public class Main{
     }
     public static void exibirMenu(Connection conn, Scanner sc ) {
 
-        System.out.println("\n=== Biblioteca ===");
+        System.out.println("\n== Biblioteca ==");
         System.out.println("1. Listar livros");
         System.out.println("2. Cadastrar livro");
         System.out.println("3. Emprestar livro");
